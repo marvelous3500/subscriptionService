@@ -4,10 +4,10 @@
   "description": "this app is use for subscription plan and more ",
   "main": "app.js ",
   "scripts": {
-    "build": "babel api -d lib",
-    "start": "nodemon app.js --watch server --exec babel-node",
+    "build": "node init && babel api -d lib",
+    "start": "node init && nodemon app.js --watch server --exec babel-node",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start:dev": "nodemon app.js --legacy-watch --exec babel-node"
+    "start:dev": "node init && nodemon app.js --legacy-watch --exec babel-node"
   },
   "author": "marvelous sylvester",
   "license": "ISC",
